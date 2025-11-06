@@ -1,0 +1,7 @@
+step 1 : we need a key pair
+step 2 : create a security group 
+step 3 : we require the launch template 
+step 4 : create a target group 
+step 5 : create an application load balancer
+step 6 : create an auto scaling group
+step 7 : test it using the dns for the load balncer 
